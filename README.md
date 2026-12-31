@@ -15,4 +15,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/jeevanhs9/Project/tree/master/0048-rotate-image) |
+## String
+|  |
+| ------- |
+| [0065-valid-number](https://github.com/jeevanhs9/Project/tree/master/0065-valid-number) |
 <!---LeetCode Topics End-->
