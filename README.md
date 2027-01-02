@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/jeevanhs9/Project/tree/master/0048-rotate-image) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/jeevanhs9/Project/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0120-triangle](https://github.com/jeevanhs9/Project/tree/master/0120-triangle) |
 ## Math
 |  |
 | ------- |
@@ -24,4 +25,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/jeevanhs9/Project/tree/master/0081-search-in-rotated-sorted-array-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0120-triangle](https://github.com/jeevanhs9/Project/tree/master/0120-triangle) |
 <!---LeetCode Topics End-->
